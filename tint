@@ -1,0 +1,1372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>BlackOutLab – Premium Window Tinting in Ceres, CA</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Premium auto, residential, and commercial window tinting in Ceres, CA. Clean installs, lifetime quality, and fast turnaround." />
+  <style>
+    :root {
+      --bg-dark: #050608;
+      --bg-card: #111319;
+      --accent: #1e90ff;
+      --accent-soft: #2b6cb0;
+      --text-main: #f5f5f5;
+      --text-muted: #a0aec0;
+      --danger: #ff4b4b;
+      --success: #22c55e;
+      --border-subtle: #2d3748;
+      --font-main: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: var(--font-main);
+      background: radial-gradient(circle at top, #111827 0, #020308 55%, #000 100%);
+      color: var(--text-main);
+      line-height: 1.6;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    .page {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 1.5rem;
+      padding-bottom: 6rem;
+    }
+
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: 0.75rem 0 1.25rem;
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      backdrop-filter: blur(16px);
+      background: linear-gradient(to bottom, rgba(5, 6, 8, 0.95), rgba(5, 6, 8, 0.75), transparent);
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+
+    .logo-mark {
+      width: 34px;
+      height: 34px;
+      border-radius: 999px;
+      background: radial-gradient(circle at 30% 20%, #4b5563, #020617);
+      border: 1px solid rgba(148, 163, 184, 0.4);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 0.9rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .logo-text-main {
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      font-size: 0.9rem;
+      text-transform: uppercase;
+    }
+
+    .logo-text-sub {
+      font-size: 0.7rem;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+    }
+
+    nav {
+      display: flex;
+      gap: 1.25rem;
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--text-muted);
+    }
+
+    nav a:hover {
+      color: var(--text-main);
+    }
+
+    .header-cta {
+      display: flex;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      border-radius: 999px;
+      padding: 0.55rem 1.1rem;
+      font-size: 0.85rem;
+      border: 1px solid transparent;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      cursor: pointer;
+      background: none;
+      color: var(--text-main);
+      white-space: nowrap;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--accent), var(--accent-soft));
+      border-color: rgba(255, 255, 255, 0.08);
+      box-shadow: 0 0 18px rgba(37, 99, 235, 0.45);
+    }
+
+    .btn-outline {
+      border-color: rgba(148, 163, 184, 0.5);
+      background: rgba(15, 23, 42, 0.7);
+    }
+
+    .btn-ghost {
+      border-color: transparent;
+      background: rgba(15, 23, 42, 0.3);
+    }
+
+    .btn span.icon {
+      font-size: 1rem;
+    }
+
+    main {
+      display: flex;
+      flex-direction: column;
+      gap: 3rem;
+      margin-top: 0.5rem;
+    }
+
+    /* Hero */
+    .hero {
+      display: grid;
+      grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+      gap: 2.5rem;
+      align-items: center;
+    }
+
+    .hero-kicker {
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      color: var(--accent);
+      margin-bottom: 0.75rem;
+    }
+
+    .hero-title {
+      font-size: clamp(2.2rem, 4vw, 3rem);
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin-bottom: 0.75rem;
+    }
+
+    .hero-title span.highlight {
+      background: linear-gradient(120deg, #e5e7eb, #60a5fa);
+      -webkit-background-clip: text;
+      color: transparent;
+    }
+
+    .hero-subtitle {
+      color: var(--text-muted);
+      max-width: 28rem;
+      font-size: 0.95rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .hero-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .badge {
+      border-radius: 999px;
+      border: 1px solid rgba(148, 163, 184, 0.4);
+      padding: 0.35rem 0.8rem;
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      background: rgba(15, 23, 42, 0.7);
+    }
+
+    .badge-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 999px;
+      background: var(--success);
+      box-shadow: 0 0 10px rgba(34, 197, 94, 0.7);
+    }
+
+    .hero-ctas {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .hero-microcopy {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    .hero-microcopy span {
+      color: var(--accent);
+    }
+
+    .hero-right {
+      position: relative;
+    }
+
+    .hero-card {
+      background: radial-gradient(circle at top left, #1f2937, #020617);
+      border-radius: 1.25rem;
+      padding: 1.25rem;
+      border: 1px solid rgba(148, 163, 184, 0.4);
+      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.8);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-car {
+      border-radius: 0.9rem;
+      border: 1px solid rgba(148, 163, 184, 0.4);
+      background: linear-gradient(135deg, #020617, #111827);
+      height: 210px;
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      align-items: flex-end;
+      padding: 1rem 1.2rem;
+    }
+
+    .hero-car::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at 20% 0, rgba(59, 130, 246, 0.5), transparent 55%);
+      opacity: 0.9;
+    }
+
+    .hero-car-visual {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(120deg, #020617 0, #020617 35%, #111827 60%, #020617 100%);
+      mix-blend-mode: screen;
+      opacity: 0.9;
+    }
+
+    .hero-car-overlay {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+    }
+
+    .hero-car-label {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      color: var(--text-muted);
+    }
+
+    .hero-car-title {
+      font-size: 1.1rem;
+      font-weight: 600;
+    }
+
+    .hero-car-meta {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    .hero-car-tag {
+      margin-top: 0.4rem;
+      font-size: 0.75rem;
+      padding: 0.25rem 0.7rem;
+      border-radius: 999px;
+      background: rgba(15, 23, 42, 0.9);
+      border: 1px solid rgba(148, 163, 184, 0.5);
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+    }
+
+    .hero-floating {
+      position: absolute;
+      right: 0.75rem;
+      top: 0.75rem;
+      background: rgba(15, 23, 42, 0.95);
+      border-radius: 0.9rem;
+      padding: 0.6rem 0.8rem;
+      border: 1px solid rgba(148, 163, 184, 0.5);
+      font-size: 0.75rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.15rem;
+    }
+
+    .hero-floating span.value {
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+
+    .hero-floating span.label {
+      color: var(--text-muted);
+      font-size: 0.7rem;
+    }
+
+    .hero-quote {
+      margin-top: 1rem;
+      background: rgba(15, 23, 42, 0.9);
+      border-radius: 0.9rem;
+      padding: 0.9rem;
+      border: 1px dashed rgba(148, 163, 184, 0.6);
+      font-size: 0.8rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+    }
+
+    .hero-quote-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .hero-quote-title {
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: var(--text-muted);
+    }
+
+    .hero-quote-pill {
+      font-size: 0.7rem;
+      padding: 0.2rem 0.6rem;
+      border-radius: 999px;
+      background: rgba(15, 23, 42, 0.9);
+      border: 1px solid rgba(148, 163, 184, 0.6);
+    }
+
+    .hero-quote-form {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 0.5rem;
+      margin-top: 0.4rem;
+    }
+
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 0.15rem;
+    }
+
+    .field label {
+      font-size: 0.7rem;
+      color: var(--text-muted);
+    }
+
+    .field select,
+    .field input {
+      border-radius: 0.6rem;
+      border: 1px solid rgba(75, 85, 99, 0.9);
+      background: rgba(15, 23, 42, 0.95);
+      color: var(--text-main);
+      padding: 0.35rem 0.5rem;
+      font-size: 0.8rem;
+    }
+
+    .hero-quote-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 0.5rem;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+    }
+
+    .hero-quote-estimate {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    .hero-quote-estimate span {
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    /* Sections */
+    section {
+      margin-top: 2.5rem;
+    }
+
+    .section-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 1rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .section-kicker {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      color: var(--accent);
+      margin-bottom: 0.25rem;
+    }
+
+    .section-title {
+      font-size: 1.3rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+    }
+
+    .section-subtitle {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      max-width: 22rem;
+    }
+
+    /* Trust bar */
+    .trust-bar {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 0.75rem;
+    }
+
+    .trust-item {
+      background: rgba(15, 23, 42, 0.9);
+      border-radius: 0.9rem;
+      padding: 0.7rem 0.8rem;
+      border: 1px solid rgba(55, 65, 81, 0.9);
+      font-size: 0.8rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.2rem;
+    }
+
+    .trust-label {
+      color: var(--text-muted);
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+    }
+
+    .trust-value {
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+
+    /* Services */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1rem;
+    }
+
+    .card {
+      background: rgba(15, 23, 42, 0.9);
+      border-radius: 1rem;
+      padding: 1rem;
+      border: 1px solid rgba(55, 65, 81, 0.9);
+      display: flex;
+      flex-direction: column;
+      gap: 0.6rem;
+      font-size: 0.85rem;
+    }
+
+    .card-title {
+      font-size: 0.95rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+    }
+
+    .card-tagline {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    .card-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.25rem;
+      margin-top: 0.25rem;
+    }
+
+    .card-list li::before {
+      content: "• ";
+      color: var(--accent);
+    }
+
+    .card-footer {
+      margin-top: auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+    }
+
+    .card-price {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    .card-price span {
+      color: var(--text-main);
+      font-weight: 600;
+    }
+
+    /* Gallery */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 0.75rem;
+    }
+
+    .gallery-item {
+      position: relative;
+      border-radius: 0.9rem;
+      overflow: hidden;
+      border: 1px solid rgba(55, 65, 81, 0.9);
+      background: radial-gradient(circle at top, #111827, #020617);
+      height: 160px;
+      display: flex;
+      align-items: flex-end;
+      padding: 0.6rem 0.7rem;
+      font-size: 0.8rem;
+    }
+
+    .gallery-label {
+      position: relative;
+      z-index: 2;
+    }
+
+    .gallery-label span {
+      display: block;
+    }
+
+    .gallery-label .type {
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      font-size: 0.7rem;
+      color: var(--text-muted);
+    }
+
+    .gallery-label .desc {
+      font-size: 0.85rem;
+      font-weight: 500;
+    }
+
+    .gallery-cta {
+      position: absolute;
+      right: 0.6rem;
+      top: 0.6rem;
+      font-size: 0.7rem;
+      padding: 0.25rem 0.6rem;
+      border-radius: 999px;
+      background: rgba(15, 23, 42, 0.9);
+      border: 1px solid rgba(148, 163, 184, 0.7);
+    }
+
+    /* Reviews */
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 0.75rem;
+    }
+
+    .review {
+      background: rgba(15, 23, 42, 0.9);
+      border-radius: 0.9rem;
+      padding: 0.8rem;
+      border: 1px solid rgba(55, 65, 81, 0.9);
+      font-size: 0.8rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+    }
+
+    .review-stars {
+      color: #facc15;
+      font-size: 0.8rem;
+    }
+
+    .review-text {
+      color: var(--text-main);
+    }
+
+    .review-name {
+      color: var(--text-muted);
+      font-size: 0.75rem;
+    }
+
+    /* Contact / booking */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+      gap: 1.5rem;
+    }
+
+    .contact-card {
+      background: rgba(15, 23, 42, 0.9);
+      border-radius: 1rem;
+      padding: 1rem;
+      border: 1px solid rgba(55, 65, 81, 0.9);
+      font-size: 0.85rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.7rem;
+    }
+
+    .contact-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      align-items: center;
+    }
+
+    .contact-label {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+    }
+
+    .contact-value {
+      font-size: 0.9rem;
+      font-weight: 500;
+    }
+
+    .contact-form {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.6rem;
+      margin-top: 0.4rem;
+    }
+
+    .contact-form .field-full {
+      grid-column: 1 / -1;
+    }
+
+    .contact-form textarea {
+      border-radius: 0.6rem;
+      border: 1px solid rgba(75, 85, 99, 0.9);
+      background: rgba(15, 23, 42, 0.95);
+      color: var(--text-main);
+      padding: 0.45rem 0.55rem;
+      font-size: 0.8rem;
+      min-height: 80px;
+      resize: vertical;
+    }
+
+    .map-card {
+      background: rgba(15, 23, 42, 0.9);
+      border-radius: 1rem;
+      padding: 1rem;
+      border: 1px solid rgba(55, 65, 81, 0.9);
+      font-size: 0.8rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.6rem;
+    }
+
+    .map-placeholder {
+      border-radius: 0.8rem;
+      border: 1px solid rgba(55, 65, 81, 0.9);
+      background: radial-gradient(circle at top, #1f2937, #020617);
+      height: 180px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--text-muted);
+      font-size: 0.8rem;
+    }
+
+    /* About */
+    .about-card {
+      background: rgba(15, 23, 42, 0.9);
+      border-radius: 1rem;
+      padding: 1rem;
+      border: 1px solid rgba(55, 65, 81, 0.9);
+      font-size: 0.85rem;
+      display: grid;
+      grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.9fr);
+      gap: 1rem;
+    }
+
+    .about-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.25rem;
+      margin-top: 0.25rem;
+    }
+
+    .about-list li::before {
+      content: "• ";
+      color: var(--accent);
+    }
+
+    .about-tag {
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      margin-bottom: 0.25rem;
+    }
+
+    .about-highlight {
+      font-size: 0.9rem;
+      font-weight: 500;
+    }
+
+    /* Final CTA */
+    .final-cta {
+      margin-top: 2.5rem;
+      text-align: center;
+      padding: 1.5rem 1rem;
+      border-radius: 1.1rem;
+      border: 1px solid rgba(55, 65, 81, 0.9);
+      background: radial-gradient(circle at top, rgba(37, 99, 235, 0.25), rgba(15, 23, 42, 0.95));
+    }
+
+    .final-cta-title {
+      font-size: 1.3rem;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      margin-bottom: 0.4rem;
+    }
+
+    .final-cta-sub {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      margin-bottom: 1rem;
+    }
+
+    .final-cta-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.6rem;
+    }
+
+    footer {
+      margin-top: 2rem;
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      display: flex;
+      justify-content: space-between;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+      border-top: 1px solid rgba(31, 41, 55, 0.9);
+      padding-top: 0.75rem;
+    }
+
+    /* Sticky mobile bar */
+    .sticky-bar {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      z-index: 30;
+      background: rgba(3, 7, 18, 0.98);
+      border-top: 1px solid rgba(31, 41, 55, 0.9);
+      padding: 0.4rem 0.8rem;
+      display: none;
+    }
+
+    .sticky-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      gap: 0.4rem;
+    }
+
+    .sticky-inner .btn {
+      flex: 1;
+      justify-content: center;
+      font-size: 0.8rem;
+      padding: 0.5rem 0.4rem;
+    }
+
+    @media (max-width: 900px) {
+      .hero {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .hero-right {
+        order: -1;
+      }
+
+      .services-grid,
+      .gallery-grid,
+      .reviews-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .contact-grid {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .about-card {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .trust-bar {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 640px) {
+      header {
+        flex-wrap: wrap;
+        gap: 0.6rem;
+      }
+
+      nav {
+        display: none;
+      }
+
+      .services-grid,
+      .gallery-grid,
+      .reviews-grid,
+      .trust-bar {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .hero-quote-form {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .contact-form {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .sticky-bar {
+        display: block;
+      }
+
+      body {
+        padding-bottom: 3.2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <div class="logo">
+        <div class="logo-mark">BL</div>
+        <div>
+          <div class="logo-text-main">BLACKOUTLAB</div>
+          <div class="logo-text-sub">WINDOW TINT STUDIO · CERES, CA</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#services">Services</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact">Book</a>
+      </nav>
+      <div class="header-cta">
+        <a href="tel:+12095555555" class="btn btn-outline">
+          <span class="icon">📞</span> Call
+        </a>
+        <a href="sms:+12095555555" class="btn btn-ghost">
+          <span class="icon">💬</span> Text
+        </a>
+        <a href="#contact" class="btn btn-primary">
+          <span class="icon">📅</span> Book
+        </a>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero -->
+      <section class="hero">
+        <div>
+          <div class="hero-kicker">Premium window tinting · Ceres, CA</div>
+          <h1 class="hero-title">
+            Black out your ride with <span class="highlight">clean, lifetime-quality tint.</span>
+          </h1>
+          <p class="hero-subtitle">
+            Professional auto, residential, and commercial window tinting in Ceres & Turlock.
+            Clean installs, fast turnaround, and films backed by a lifetime warranty.
+          </p>
+
+          <div class="hero-badges">
+            <div class="badge">
+              <span class="badge-dot"></span>
+              5.0 ★ Google Rated
+            </div>
+            <div class="badge">Lifetime Warranty Films</div>
+            <div class="badge">Same-Day Slots Available</div>
+            <div class="badge">Serving Ceres · Turlock · Modesto</div>
+          </div>
+
+          <div class="hero-ctas">
+            <a href="tel:+12095555555" class="btn btn-primary">
+              <span class="icon">📞</span> Call Now
+            </a>
+            <a href="sms:+12095555555" class="btn btn-outline">
+              <span class="icon">💬</span> Text for Quote
+            </a>
+            <a href="#contact" class="btn btn-ghost">
+              <span class="icon">📅</span> Book Appointment
+            </a>
+          </div>
+          <div class="hero-microcopy">
+            Call to talk to a tint expert · <span>Text for the fastest quote</span> · Book in under 30 seconds
+          </div>
+        </div>
+
+        <div class="hero-right">
+          <div class="hero-card">
+            <div class="hero-car">
+              <div class="hero-car-visual"></div>
+              <div class="hero-car-overlay">
+                <div class="hero-car-label">Live example · Full blackout</div>
+                <div class="hero-car-title">Ceramic tint · 5% rear · 20% front</div>
+                <div class="hero-car-meta">Heat reduction · Privacy · Clean edges · No bubbles</div>
+                <div class="hero-car-tag">
+                  <span>⚡ Same-day install available</span>
+                </div>
+              </div>
+              <div class="hero-floating">
+                <span class="value">$260–$340</span>
+                <span class="label">Typical full sedan</span>
+              </div>
+            </div>
+
+            <div class="hero-quote">
+              <div class="hero-quote-header">
+                <div class="hero-quote-title">Instant quote preview</div>
+                <div class="hero-quote-pill">AI-assisted · No obligation</div>
+              </div>
+              <div class="hero-quote-form">
+                <div class="field">
+                  <label for="vehicle">Vehicle</label>
+                  <input id="vehicle" type="text" placeholder="e.g. 2021 Honda Civic" />
+                </div>
+                <div class="field">
+                  <label for="windows">Windows</label>
+                  <select id="windows">
+                    <option>All windows</option>
+                    <option>Front doors only</option>
+                    <option>Rear half only</option>
+                    <option>Windshield strip</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="tint">Tint %</label>
+                  <select id="tint">
+                    <option>Not sure yet</option>
+                    <option>5% (Darkest)</option>
+                    <option>15%</option>
+                    <option>20%</option>
+                    <option>35%</option>
+                  </select>
+                </div>
+              </div>
+              <div class="hero-quote-footer">
+                <div class="hero-quote-estimate">
+                  Estimated range: <span>$220–$360</span> · Final quote confirmed by text or call.
+                </div>
+                <a href="sms:+12095555555" class="btn btn-primary">
+                  <span class="icon">💬</span> Text me my quote
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Trust bar -->
+      <section>
+        <div class="trust-bar">
+          <div class="trust-item">
+            <div class="trust-label">Rating</div>
+            <div class="trust-value">5.0 ★ Google Reviews</div>
+            <div class="card-tagline">Real local customers · Verified installs</div>
+          </div>
+          <div class="trust-item">
+            <div class="trust-label">Warranty</div>
+            <div class="trust-value">Lifetime on film</div>
+            <div class="card-tagline">Fade, peel, and bubble protection</div>
+          </div>
+          <div class="trust-item">
+            <div class="trust-label">Turnaround</div>
+            <div class="trust-value">1–2 hour installs</div>
+            <div class="card-tagline">Most cars done same day</div>
+          </div>
+          <div class="trust-item">
+            <div class="trust-label">Coverage</div>
+            <div class="trust-value">Ceres · Turlock · Modesto</div>
+            <div class="card-tagline">3000 Mc Kittrick Ct, Ceres, CA</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Services -->
+      <section id="services">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">Services</div>
+            <div class="section-title">Tint built around how you drive & live</div>
+          </div>
+          <div class="section-subtitle">
+            Auto, residential, and commercial tinting with clean installs, premium films, and lifetime-backed quality.
+          </div>
+        </div>
+
+        <div class="services-grid">
+          <div class="card">
+            <div class="card-title">Auto window tint</div>
+            <div class="card-tagline">Make your car cooler, darker, and more private.</div>
+            <ul class="card-list">
+              <li>Heat and glare reduction</li>
+              <li>UV protection for you and your interior</li>
+              <li>Privacy and a clean, blacked-out look</li>
+              <li>Ceramic, carbon, and standard film options</li>
+            </ul>
+            <div class="card-footer">
+              <div class="card-price">
+                Typical full car: <span>$220–$380</span>
+              </div>
+              <a href="sms:+12095555555" class="btn btn-outline">
+                Get auto quote
+              </a>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-title">Residential tint</div>
+            <div class="card-tagline">Cooler rooms, less glare, more privacy at home.</div>
+            <ul class="card-list">
+              <li>Reduce heat and energy bills</li>
+              <li>Block UV to protect floors and furniture</li>
+              <li>Daytime privacy without heavy curtains</li>
+              <li>Neutral and reflective film options</li>
+            </ul>
+            <div class="card-footer">
+              <div class="card-price">
+                Projects from <span>$280+</span>
+              </div>
+              <a href="sms:+12095555555" class="btn btn-outline">
+                Schedule home visit
+              </a>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-title">Commercial tint</div>
+            <div class="card-tagline">Comfort, privacy, and a cleaner look for your business.</div>
+            <ul class="card-list">
+              <li>Reduce heat load on your HVAC</li>
+              <li>Glare control for offices and storefronts</li>
+              <li>Privacy films and branding options</li>
+              <li>After-hours installs available</li>
+            </ul>
+            <div class="card-footer">
+              <div class="card-price">
+                Custom quotes · <span>Free walkthrough</span>
+              </div>
+              <a href="tel:+12095555555" class="btn btn-outline">
+                Talk to a specialist
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Gallery -->
+      <section id="gallery">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">Gallery</div>
+            <div class="section-title">See the blackout difference</div>
+          </div>
+          <div class="section-subtitle">
+            Real installs, real cars, real homes. Tap the look you want and we’ll match it to your vehicle or property.
+          </div>
+        </div>
+
+        <div class="gallery-grid">
+          <div class="gallery-item">
+            <div class="gallery-label">
+              <span class="type">Auto · Full blackout</span>
+              <span class="desc">Sedan · 5% rear · 20% front</span>
+            </div>
+            <div class="gallery-cta">Tap to request this look</div>
+          </div>
+          <div class="gallery-item">
+            <div class="gallery-label">
+              <span class="type">Auto · Daily driver</span>
+              <span class="desc">SUV · 20% all around</span>
+            </div>
+            <div class="gallery-cta">Tap to request this look</div>
+          </div>
+          <div class="gallery-item">
+            <div class="gallery-label">
+              <span class="type">Residential</span>
+              <span class="desc">Living room heat & glare control</span>
+            </div>
+            <div class="gallery-cta">Tap to request this look</div>
+          </div>
+          <div class="gallery-item">
+            <div class="gallery-label">
+              <span class="type">Commercial</span>
+              <span class="desc">Storefront privacy & branding</span>
+            </div>
+            <div class="gallery-cta">Tap to request this look</div>
+          </div>
+          <div class="gallery-item">
+            <div class="gallery-label">
+              <span class="type">Windshield strip</span>
+              <span class="desc">Sun strip for glare reduction</span>
+            </div>
+            <div class="gallery-cta">Tap to request this look</div>
+          </div>
+          <div class="gallery-item">
+            <div class="gallery-label">
+              <span class="type">Detail shot</span>
+              <span class="desc">Clean edges · No bubbles</span>
+            </div>
+            <div class="gallery-cta">Tap to request this look</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Reviews -->
+      <section id="reviews">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">Reviews</div>
+            <div class="section-title">What local drivers are saying</div>
+          </div>
+          <div class="section-subtitle">
+            Pulled straight from Google and real messages. Your neighbors already trust BlackOutLab with their tint.
+          </div>
+        </div>
+
+        <div class="reviews-grid">
+          <div class="review">
+            <div class="review-stars">★★★★★</div>
+            <div class="review-text">
+              “Super clean work. In and out in about an hour and a half. Car looks completely different now.”
+            </div>
+            <div class="review-name">– J. Martinez · Ceres</div>
+          </div>
+          <div class="review">
+            <div class="review-stars">★★★★★</div>
+            <div class="review-text">
+              “They walked me through tint options, explained the law, and helped me pick the right shade. Highly recommend.”
+            </div>
+            <div class="review-name">– A. Lopez · Turlock</div>
+          </div>
+          <div class="review">
+            <div class="review-stars">★★★★★</div>
+            <div class="review-text">
+              “House is way cooler in the afternoon now. Wish we did the windows sooner. Install was super professional.”
+            </div>
+            <div class="review-name">– R. Singh · Modesto</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact / booking -->
+      <section id="contact">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">Book now</div>
+            <div class="section-title">Lock in your tint appointment</div>
+          </div>
+          <div class="section-subtitle">
+            Same-day and next-day slots available. No payment required to reserve. We’ll confirm everything by text or call.
+          </div>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-card">
+            <div class="contact-row">
+              <div>
+                <div class="contact-label">Fastest options</div>
+                <div class="contact-value">Call or text for instant response</div>
+              </div>
+              <div class="header-cta">
+                <a href="tel:+12095555555" class="btn btn-primary">
+                  <span class="icon">📞</span> Call now
+                </a>
+                <a href="sms:+12095555555" class="btn btn-outline">
+                  <span class="icon">💬</span> Text now
+                </a>
+              </div>
+            </div>
+
+            <div class="contact-row">
+              <div class="contact-label">Smart booking form</div>
+              <div class="contact-value">Takes about 30 seconds</div>
+            </div>
+
+            <form class="contact-form">
+              <div class="field">
+                <label for="name">Name</label>
+                <input id="name" type="text" placeholder="Your name" />
+              </div>
+              <div class="field">
+                <label for="phone">Phone</label>
+                <input id="phone" type="tel" placeholder="Best number to reach you" />
+              </div>
+              <div class="field">
+                <label for="car">Vehicle</label>
+                <input id="car" type="text" placeholder="Year · Make · Model" />
+              </div>
+              <div class="field">
+                <label for="service">Service</label>
+                <select id="service">
+                  <option>Auto tint</option>
+                  <option>Residential tint</option>
+                  <option>Commercial tint</option>
+                </select>
+              </div>
+              <div class="field field-full">
+                <label for="details">Windows & preferred date</label>
+                <textarea id="details" placeholder="Which windows? Any specific date/time?"></textarea>
+              </div>
+              <div class="field field-full">
+                <button type="submit" class="btn btn-primary">
+                  <span class="icon">📅</span> Request my appointment
+                </button>
+              </div>
+            </form>
+            <div class="hero-microcopy">
+              We’ll text you back with a confirmed time and final quote before you come in.
+            </div>
+          </div>
+
+          <div class="map-card">
+            <div class="contact-label">Location</div>
+            <div class="contact-value">3000 Mc Kittrick Ct, Ceres, CA</div>
+            <div class="hero-microcopy">
+              Just minutes from downtown Ceres · Easy access from Turlock and Modesto.
+            </div>
+            <div class="map-placeholder">
+              Map embed goes here (Google Maps iframe)
+            </div>
+            <a href="https://maps.google.com" class="btn btn-outline" target="_blank" rel="noopener">
+              Open in Google Maps
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- About -->
+      <section id="about">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">About</div>
+            <div class="section-title">Built for clean installs & happy customers</div>
+          </div>
+          <div class="section-subtitle">
+            BlackOutLab is a focused tint studio. No distractions, no rush jobs—just clean work and long-term results.
+          </div>
+        </div>
+
+        <div class="about-card">
+          <div>
+            <div class="about-tag">Who we are</div>
+            <div class="about-highlight">
+              A dedicated tint shop serving Ceres, Turlock, and Modesto with premium films and detail-focused installs.
+            </div>
+            <ul class="about-list">
+              <li>Specialized in auto, residential, and commercial tint</li>
+              <li>Obsessed with clean edges and bubble-free installs</li>
+              <li>We walk you through tint options and legal limits</li>
+              <li>We treat every car and property like it’s our own</li>
+            </ul>
+          </div>
+          <div>
+            <div class="about-tag">Why customers choose BlackOutLab</div>
+            <ul class="about-list">
+              <li>Lifetime warranty on our premium films</li>
+              <li>Transparent pricing ranges before you book</li>
+              <li>Fast turnaround with quality control on every job</li>
+              <li>Real local reviews and repeat customers</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Final CTA -->
+      <section class="final-cta">
+        <div class="final-cta-title">Ready to black out your ride?</div>
+        <div class="final-cta-sub">
+          Limited same-day and next-day slots available. Lock in your time now—call, text, or book online.
+        </div>
+        <div class="final-cta-buttons">
+          <a href="tel:+12095555555" class="btn btn-primary">
+            <span class="icon">📞</span> Call now
+          </a>
+          <a href="sms:+12095555555" class="btn btn-outline">
+            <span class="icon">💬</span> Text for quote
+          </a>
+          <a href="#contact" class="btn btn-ghost">
+            <span class="icon">📅</span> Book appointment
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div>© BlackOutLab · Window Tint Studio · Ceres, CA</div>
+      <div>3000 Mc Kittrick Ct, Ceres, CA · Call/Text: (209) 555‑5555</div>
+    </footer>
+  </div>
+
+  <!-- Sticky mobile bar -->
+  <div class="sticky-bar">
+    <div class="sticky-inner">
+      <a href="tel:+12095555555" class="btn btn-primary">
+        <span class="icon">📞</span> Call
+      </a>
+      <a href="sms:+12095555555" class="btn btn-outline">
+        <span class="icon">💬</span> Text
+      </a>
+      <a href="#contact" class="btn btn-ghost">
+        <span class="icon">📅</span> Book
+      </a>
+    </div>
+  </div>
+</body>
+</html>
